@@ -2,7 +2,7 @@ import Image from "next/image";
 
 /** Swap `imageSrc` to e.g. `/profile.jpg` after adding your photo to `public/`. */
 const author = {
-  name: "Elaine Lin",
+  name: "Elaine (Yi-Han) Lin",
   role: "Founder & Lead Researcher, Teen Digital Behavior Lab",
   imageSrc: "/profile.jpg",
   imageAlt: "Portrait of the author",
